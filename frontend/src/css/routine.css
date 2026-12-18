@@ -1,0 +1,17 @@
+/* Routine styles */
+.routine-tabs{display:flex;gap:9px;margin-bottom:16px}
+
+.routine-tabs span{display:flex;align-items:center;gap:8px;padding:11px 16px;background:#fff;border:1px solid var(--line);border-radius:9px;font-size:11px;color:#858591}
+
+.routine-tabs .selected{background:#EAF0F7;border-color:#C8D9EC;color:#8E1825;font-weight:700}
+
+.step{display:flex;
+    align-items:flex-start;gap:13px;padding:17px 0;border-bottom:1px solid var(--line)}
+
+.step-no{width:29px;height:29px;border-radius:9px;background:#EAF0F7;color:#8E1825;display:grid;place-items:center;font-size:10px;font-weight:700}
+
+.step p{font-size:10px;color:#999;margin:5px 0}
+
+.step small{display:flex;align-items:center;gap:5px;color:#aaa;font-size:9px}
+
+.step input{margin-left:auto;accent-color:#719778}

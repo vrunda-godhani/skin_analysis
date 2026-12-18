@@ -1,0 +1,14 @@
+/* Auth styles */
+.auth-page{min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(circle at 50% 20%,#EAF0F7,#FFFDF8 55%)}
+
+.auth-card{width:min(420px,calc(100% - 32px));padding:30px}
+
+.auth-symbol{width:45px;height:45px;background:#EAF0F7;color:#8E1825;border-radius:13px;display:grid;place-items:center;margin-bottom:20px}
+
+.auth-card h1{font:500 28px "Playfair Display";margin:8px 0}
+
+.auth-switch{text-align:center;font-size:10px;margin:18px 0;color:#888}
+
+.auth-switch a{color:#8E1825;font-weight:700}
+
+.auth-card>small{display:block;text-align:center;font-size:9px}

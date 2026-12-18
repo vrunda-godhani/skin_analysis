@@ -1,0 +1,31 @@
+/* Chat styles */
+.chat-card{padding:0;overflow:hidden}
+
+.chat-top{padding:17px 20px;display:flex;align-items:center;gap:11px;border-bottom:1px solid var(--line)}
+
+.assistant-avatar{width:38px;height:38px;background:#EAF0F7;color:#8E1825;border-radius:12px;display:grid;place-items:center}
+
+.chat-top b{font-size:11px}
+
+.chat-top small{display:block;font-size:9px;color:#999;margin-top:4px}
+
+.online{display:inline-block;width:6px;height:6px;background:#6EAD7B;border-radius:50%;margin-right:4px}
+
+.chat-messages{min-height:250px;padding:22px;display:flex;flex-direction:column;gap:12px;background:#FFFCFB}
+
+.bubble{max-width:72%;padding:12px 14px;border-radius:13px;font-size:11px;line-height:1.6}
+
+.bubble.bot{background:#fff;border:1px solid var(--line);align-self:flex-start}
+
+.bubble.user{background:var(--navy);color:#fff;align-self:flex-end}
+
+.suggestions{display:flex;gap:7px;padding:0 20px 14px;flex-wrap:wrap}
+
+.suggestions button{background:#EAF0F7;border:1px solid #DCE7F2;color:#9C6B6D;border-radius:20px;padding:7px 10px;font-size:9px}
+
+.chat-compose{display:flex;padding:14px 18px;border-top:1px solid var(--line);gap:10px}
+
+.chat-compose input{flex:1;border:0;outline:0;font-size:11px}
+
+.send-btn{width:35px;height:35px;border:0;border-radius:10px;
+background:var(--navy);color:#fff}

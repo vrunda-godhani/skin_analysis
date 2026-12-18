@@ -1,0 +1,58 @@
+/* Dashboard styles */
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:18px 0}
+
+.stat{padding:18px 20px;position:relative}
+
+.stat-icon{position:absolute;right:19px;top:17px;width:32px;height:32px;border-radius:10px;background:#EAF0F7;color:#8E1825;display:grid;place-items:center;font-size:18px}
+
+.stat-label{font-size:10px;color:#8B8D99}
+
+.stat-value{font-family:"Playfair Display";font-size:29px;margin:9px 0 2px}
+
+.stat-value small{font:11px "DM Sans";color:#999;margin-left:4px}
+
+.stat-note{font-size:10px;color:#6B9A78}
+
+.welcome{min-height:225px;border-radius:17px;background:var(--navy);color:#fff;padding:30px 35px;display:flex;justify-content:space-between;overflow:hidden;position:relative}
+
+.welcome h1{font:500 31px "Playfair Display";line-height:1.15;margin:9px 0}
+
+.welcome p{font-size:11px;color:#E5EAF2}
+
+.welcome-art{width:40%;position:relative;background:radial-gradient(circle at 50% 50%,#C8D9EC 0 18%,transparent 19%)}
+
+.sun-orb{position:absolute;width:155px;height:155px;border-radius:50%;background:linear-gradient(135deg,#C8D9EC,#FFEDAD);right:65px;top:8px;box-shadow:0 0 70px #f7a5a550}
+
+.plant{position:absolute;right:108px;top:26px;font-size:120px;color:#fff8;transform:rotate(-20deg)}
+
+.welcome-note{position:absolute;right:0;bottom:0;font:italic 14px "Playfair Display";color:#FFEDAD}
+
+.two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:17px;margin:17px 0}
+
+.chart{height:190px}
+
+.chart.tall{height:260px}
+
+.routine-item{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid #f3eeec}
+
+.routine-item b,.step b{font-size:11px}
+
+.routine-item small{display:block;font-size:10px;color:#999;margin-top:4px}
+
+.check{width:19px;height:19px;border:1px solid #ddd;border-radius:6px;display:grid;place-items:center;color:#fff}
+
+.check.checked{background:#6D9A7A;border-color:#6D9A7A}
+
+.routine-time{margin-left:auto;color:#AAA;font-size:9px}
+
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+.quick-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;position:relative}
+
+.quick-icon{width:36px;height:36px;border-radius:11px;background:#EAF0F7;color:#8E1825;display:grid;place-items:center;margin-bottom:15px}
+
+.quick-card b{font-size:12px}
+
+.quick-card p{font-size:10px;color:#999}
+
+.quick-card>svg{position:absolute;right:17px;top:18px;color:#AAA}

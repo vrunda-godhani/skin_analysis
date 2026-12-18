@@ -1,0 +1,16 @@
+/* Weather styles */
+.weather-card{background:linear-gradient(110deg,#8E1825,#6F2732);border-radius:17px;color:#fff;padding:27px 32px;display:flex;justify-content:space-between;overflow:hidden}
+
+.weather-card h2{font:500 27px "Playfair Display";margin:12px 0 4px}
+
+.weather-card p{font-size:10px;color:#D0D5E0}
+
+.weather-temp{font:38px "Playfair Display";display:flex;align-items:center;gap:12px;margin:13px 0}
+
+.weather-sun{font-size:120px;color:#FFEDAD;align-self:center;margin-right:10%}
+
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:17px}
+
+.weather-icon{width:40px;height:40px;background:#EAF0F7;color:#8E1825;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
+
+.three-col p{font-size:10px;color:#92929B;line-height:1.6}

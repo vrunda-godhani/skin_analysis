@@ -1,0 +1,26 @@
+/* History styles */
+.milestone{display:flex;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+
+.milestone-dot{width:10px;height:10px;border-radius:50%;background:#E8A0A0;margin-top:3px;box-shadow:0 0 0 4px #EAF0F7}
+
+.milestone b{font-size:10px}
+
+.milestone small{display:block;color:#999;font-size:9px;margin-top:5px}
+
+.photo-history{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:15px}
+
+.face-placeholder{height:115px;border-radius:10px;background:linear-gradient(145deg,#F8E8E5,#F5D7D1);display:grid;place-items:center;position:relative;overflow:hidden}
+
+.face-head{width:55px;height:70px;border-radius:48% 48% 44% 44%;background:#DDAE9D;position:relative;box-shadow:inset -8px -4px #cc9b8b}
+
+.face-head span,.face-head i{position:absolute;width:5px;height:3px;background:#745B58;top:30px;left:15px;border-radius:50%}
+
+.face-head i{left:36px}
+
+.face-head b{position:absolute;bottom:17px;left:24px;width:9px;height:4px;border-bottom:1px solid #9E6663;border-radius:50%}
+
+.face-placeholder small{position:absolute;bottom:6px;font-size:7px;letter-spacing:1px;color:#a27c77}
+
+.photo-history b{display:block;font-size:10px;margin-top:8px}
+
+.photo-history>div>small{font-size:9px;color:#999}

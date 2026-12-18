@@ -1,0 +1,14 @@
+/* Scanner styles */
+.ingredient-input{width:100%;height:180px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:14px;font-size:11px;outline-color:#C8D9EC}
+
+.scanner-actions{display:flex;justify-content:space-between;gap:8px;margin-top:13px}
+
+.ingredient-row{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+
+.ingredient-icon{width:34px;height:34px;border-radius:9px;background:#EAF0F7;color:#BA777A;display:grid;place-items:center}
+
+.ingredient-row div{flex:1}
+
+.ingredient-row b{font-size:11px}
+
+.ingredient-row small{display:block;color:#999;font-size:9px;margin-top:4px}

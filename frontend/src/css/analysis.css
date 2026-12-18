@@ -1,0 +1,60 @@
+/* Analysis styles */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+
+.field{display:grid;gap:7px;margin:13px 0}
+
+.field span{font-size:10px;font-weight:700;color:#747887}
+
+.field input{border:1px solid #EAE4E2;border-radius:8px;padding:11px 12px;font-size:11px;color:var(--navy);outline-color:#C8D9EC}
+
+.pref-row{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:11px}
+
+.tip{display:flex;gap:11px;background:#FFF7D8;border-radius:11px;padding:14px;margin-top:18px;color:#B87972}
+
+.tip b{font-size:11px;color:var(--navy)}
+
+.tip p{font-size:10px;color:#8D8990;line-height:1.5;margin:4px 0 0}
+
+.upload-box{border:1px dashed #E2B8B5;background:#F8FAFC;border-radius:13px;min-height:240px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;text-align:center;cursor:pointer;margin:16px 0}
+
+.upload-box input{display:none}
+
+.upload-icon{width:52px;height:52px;background:#EAF0F7;color:#8E1825;border-radius:16px;display:grid;place-items:center}
+
+.upload-box b{font-size:12px}
+
+.upload-box p{font-size:10px;color:#999;margin:0}
+
+.privacy{font-size:10px;color:#8E919B;display:flex;gap:8px;align-items:center}
+
+.photo-tips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+
+.photo-tips>div{text-align:center}
+
+.tip-visual{height:75px;border-radius:10px;display:grid;place-items:center;font-size:24px;margin-bottom:9px}
+
+.tip-visual.good{background:#EEF5EE;color:#679573}
+
+.tip-visual.no{background:#EAF0F7;color:#8E1825}
+
+.photo-tips b{font-size:10px}
+
+.photo-tips p{font-size:9px;color:#999;line-height:1.4}
+
+.report-banner{background:linear-gradient(110deg,#8E1825,#6F2732);border-radius:16px;padding:25px 30px;color:#fff;display:flex;justify-content:space-between;align-items:center}
+
+.report-banner h2{font:500 26px "Playfair Display";margin:12px 0 5px}
+
+.report-banner p{font-size:10px;color:#C8CEDA}
+
+.score-ring{width:90px;height:90px;border-radius:50%;border:7px solid #C8D9EC;display:grid;place-content:center;text-align:center}
+
+.score-ring strong{font:27px "Playfair Display"}
+
+.score-ring small{font-size:9px;color:#ddd}
+
+.finding{padding:14px 0;border-bottom:1px solid var(--line)}
+
+.finding b{display:block;font-size:12px;margin:9px 0 4px}
+
+.finding p{font-size:10px;color:#92929B;line-height:1.5}
